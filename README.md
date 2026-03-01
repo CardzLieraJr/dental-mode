@@ -11,15 +11,6 @@ git clone git@github.com:CardzLieraJr/dental-mode.git
 # Step 2: Navigate to the project directory.
 cd dental-mode
 
-# Step 3: Add your changes.
-git add .
-
-# Step 4: Commit your changes.
-git commit -m "Your commit message here"
-
-# Step 5: Push to the repository.
-git push origin main
-
 # Step 2: Navigate to the project directory.
 cd dental-mode
 
@@ -51,4 +42,14 @@ Use the following account for testing:
 Email: wiyowo1638@hutudns.com
 Password: Pass2026
 ⚠️ Note: For security reasons, avoid committing real production credentials to public repositories.
+
+##push repository
+# Step 1: Add your changes.
+git add .
+
+# Step 2: Commit your changes.
+git commit -m "Your commit message here"
+
+# Step 3: Push to the repository.
+git push origin main
 

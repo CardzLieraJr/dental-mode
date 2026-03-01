@@ -2,7 +2,6 @@
 
 ## Project info
 
-**URL**: 
 
 ```sh
 # Step 1: Clone the repository using the project's Git URL.
@@ -11,16 +10,10 @@ git clone git@github.com:CardzLieraJr/dental-mode.git
 # Step 2: Navigate to the project directory.
 cd dental-mode
 
-# Step 2: Navigate to the project directory.
-cd dental-mode
-
-#If your branch is not main, check your branch first:
-git branch
-
-#Then push using:
-git push origin <your-branch-name>
-
 # Step 3: Install the necessary dependencies.
+npm config set registry https://registry.npmjs.org/
+npm config install --frozen-lockfile
+npm config set workspaces-experimental true
 npm i
 
 # Step 4: Start the development server with auto-reloading and an instant preview.
@@ -44,6 +37,10 @@ Password: Pass2026
 ⚠️ Note: For security reasons, avoid committing real production credentials to public repositories.
 
 ##push repository
+
+#If your branch is not main, check your branch first:
+git branch
+
 # Step 1: Add your changes.
 git add .
 
@@ -52,4 +49,6 @@ git commit -m "Your commit message here"
 
 # Step 3: Push to the repository.
 git push origin main
+
+
 
